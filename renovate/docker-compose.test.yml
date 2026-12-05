@@ -24,7 +24,7 @@ services:
   qbittorrent:
     image: lscr.io/linuxserver/qbittorrent@sha256:bed7ec2b4268d7a904c864440a78c18ecc53e6b7e054413e9d1c99afb8c7f163
   tdarr:
-    image: ghcr.io/haveagitgat/tdarr@sha256:5d340a7a603a9d1f55904ebca481fff5bb6222e741b636f798106a12ffd1f2ba
+    image: ghcr.io/haveagitgat/tdarr@sha256:c6af95b1f9392d0590fbc7a0ff97f6c208ca1f3e5cc770d0c6fec5785c23caf9
   tautulli:
     image: tautulli/tautulli@sha256:e2f9410116ffd6667c32875ba2f3038aa0a6acb6c4f64403f535ae435eeaab2a
   prometheus:
