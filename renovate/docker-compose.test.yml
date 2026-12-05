@@ -8,7 +8,7 @@ services:
   grafana:
     image: grafana/grafana@sha256:81556409ba48b2b922e0adb69a2511337d8ba7578f11962eefa6149a2d815101
   jackett:
-    image: lscr.io/linuxserver/jackett@sha256:cad378d39bb2e06f043678e888999ebf77f6128f3863ee7adc3394f959616752
+    image: lscr.io/linuxserver/jackett@sha256:e17d7d6f6b49e88eaa7fa059b3245d324aefacadd44ae9dcdad83c7f3f5ab94e
   jellyfin:
     image: lscr.io/linuxserver/jellyfin@sha256:9f26191bf81291cc4b5daf8459813b28bbeec8f3ded052d0c17cba892b261f6d
   node-exporter:
