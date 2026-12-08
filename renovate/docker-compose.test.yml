@@ -26,7 +26,7 @@ services:
   tdarr:
     image: ghcr.io/haveagitgat/tdarr@sha256:5d340a7a603a9d1f55904ebca481fff5bb6222e741b636f798106a12ffd1f2ba
   tautulli:
-    image: tautulli/tautulli@sha256:e2f9410116ffd6667c32875ba2f3038aa0a6acb6c4f64403f535ae435eeaab2a
+    image: tautulli/tautulli@sha256:71a5a49191817b7704029d1ffe3daac1195c556c989dc2c6e62373d88a80c10e
   prometheus:
     image: prom/prometheus@sha256:e04987641b57704f408e31f6373ba4138ecf27cb4a165d24aabb6c38fddd0f06
   graphite:
