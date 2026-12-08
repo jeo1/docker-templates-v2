@@ -1,6 +1,6 @@
 services:
   duckdns:
-    image: lscr.io/linuxserver/duckdns@sha256:56366f7563434e224f4f4f5cde85eb2a8417827a6b83e1fd84e7d270134a272c
+    image: lscr.io/linuxserver/duckdns@sha256:fc921e6f45c8f81a2d673e1b9e80b9f763a21de63039588db84a8c4c128eb2f1
   file-server:
     image: nginx@sha256:6a3df739b6312289e87d70947d900669c1b3087474ece5814b9c01bbf2e6dde3
   gitea:
