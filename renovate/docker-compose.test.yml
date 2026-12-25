@@ -22,7 +22,7 @@ services:
   nginx:
     image: nginx@sha256:de707b1306d43065f013aa76e07e2730dc380dd813e45cfd4d36a3cd54fc195d
   qbittorrent:
-    image: lscr.io/linuxserver/qbittorrent@sha256:d8a89f6696f87d5c8490cdea6c18ce997841dd86444920c17989eb4faddd345a
+    image: lscr.io/linuxserver/qbittorrent@sha256:9bcd82a33cb07a1e22b132f3cc68bb3ac999442da8bed17728d5cf1f4b3eb5af
   tdarr:
     image: ghcr.io/haveagitgat/tdarr@sha256:5d340a7a603a9d1f55904ebca481fff5bb6222e741b636f798106a12ffd1f2ba
   tautulli:
