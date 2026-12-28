@@ -4,7 +4,7 @@ services:
   file-server:
     image: nginx@sha256:de707b1306d43065f013aa76e07e2730dc380dd813e45cfd4d36a3cd54fc195d
   gitea:
-    image: docker.gitea.com/gitea@sha256:619803f3608fee9d3689e7747343f09ca341230a0c32122740802609b097fa3d
+    image: docker.gitea.com/gitea@sha256:33bc0c980fc8e4b4760f14b4c0beeed6c0539127f8c14d7b1a474091b54b2605
   grafana:
     image: grafana/grafana@sha256:81556409ba48b2b922e0adb69a2511337d8ba7578f11962eefa6149a2d815101
   jackett:
